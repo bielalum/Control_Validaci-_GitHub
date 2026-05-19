@@ -1,1 +1,2 @@
 biel,19,dam,estudiant
+,he treballat en una empresa de ciberseguretat on he utilitzat java
